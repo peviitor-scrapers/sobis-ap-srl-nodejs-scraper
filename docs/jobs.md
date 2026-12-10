@@ -10,11 +10,11 @@
 | Location | JUD. SIBIU, MUN. SIBIU, STR. ŞERBOTA, NR.1A |
 | Website | [https://sobis-ap.ro](https://sobis-ap.ro) |
 | Careers | [https://sobis-ap.ro/cariere](https://sobis-ap.ro/cariere) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-09T19:59:24.503Z_
+_Generated: 2026-12-10T21:58:42.603Z_
 
 ### Specialist Suport Aplicații
 
