@@ -10,11 +10,11 @@
 | Location | JUD. SIBIU, MUN. SIBIU, STR. ŞERBOTA, NR.1A |
 | Website | [https://sobis-ap.ro](https://sobis-ap.ro) |
 | Careers | [https://sobis-ap.ro/cariere](https://sobis-ap.ro/cariere) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-15T00:37:41.634Z_
+_Generated: 2026-12-16T01:56:11.258Z_
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
