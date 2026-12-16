@@ -14,7 +14,7 @@
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-16T01:56:11.258Z_
+_Generated: 2026-12-16T16:43:16.330Z_
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
