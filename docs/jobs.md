@@ -10,21 +10,15 @@
 | Location | JUD. SIBIU, MUN. SIBIU, STR. ŞERBOTA, NR.1A |
 | Website | [https://sobis-ap.ro](https://sobis-ap.ro) |
 | Careers | [https://sobis-ap.ro/cariere](https://sobis-ap.ro/cariere) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (8)
+## Current Job Listings (7)
 
-_Generated: 2026-12-16T16:43:16.330Z_
+_Generated: 2026-12-17T12:24:52.655Z_
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3405980](https://mediere.anofm.ro/app/module/mediere/job/3405980)
-- **Location:** SIBIU
-- **Status:** scraped
-
-### PROGRAMATOR AJUTOR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3405976](https://mediere.anofm.ro/app/module/mediere/job/3405976)
 - **Location:** SIBIU
 - **Status:** scraped
 
