@@ -10,8 +10,8 @@
 | Location | JUD. SIBIU, MUN. SIBIU, STR. ŞERBOTA, NR.1A |
 | Website | [https://sobis-ap.ro](https://sobis-ap.ro) |
 | Careers | [https://sobis-ap.ro/cariere](https://sobis-ap.ro/cariere) |
-| Last Scraped | 2026-12-26 |
+| Last Scraped | 2026-12-27 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-26T12:28:08.491Z_
+_Generated: 2026-12-27T12:42:16.523Z_
